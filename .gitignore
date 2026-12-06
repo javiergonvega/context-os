@@ -1,0 +1,8 @@
+﻿archivo_frio/
+*.zip
+.env
+*.key
+*.pem
+*secret*
+*credentials*
+Thumbs.db
