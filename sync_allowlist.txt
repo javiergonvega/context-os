@@ -1,0 +1,20 @@
+# Lista blanca estricta de archivos espejo hacia Google Drive (CONTEXT_OS_LIVE)
+# Comenta con # cualquier archivo que prefieras dejar solo en local.
+protocolo_global.md
+clases/contexto.md
+clases/inventario.md
+clases/reglas.md
+contenido/contexto.md
+contenido/inventario.md
+contenido/reglas.md
+negocio/contexto.md
+negocio/inventario.md
+negocio/reglas.md
+personal/contexto.md
+personal/inventario.md
+personal/ocio.md
+personal/reglas.md
+quant/contexto.md
+quant/descartadas.md
+quant/inventario.md
+quant/reglas.md
